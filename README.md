@@ -73,3 +73,4 @@ print(result.json_report)                # full JSON string
 - **No decryption**: Encrypted partitions are identified structurally, not opened
 - **Evidence integrity**: All reads are passive; no modification of any kind
 "# pmgpV2" 
+"# pmgpV3" 
